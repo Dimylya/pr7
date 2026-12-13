@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск рецептов — TheMealDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Поиск рецептов</h1>
+    <p class="subtitle">Данные предоставляет TheMealDB. Попробуйте: chicken, pasta, beef.</p>
+
+    <form id="search-form" novalidate>
+      <label class="sr-only" for="search-input">Название блюда</label>
+      <input
+        id="search-input"
+        name="query"
+        type="text"
+        placeholder="Например, chicken"
+        autocomplete="off"
+        required
+      >
+      <button id="search-btn" type="submit">Найти</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section class="history-section" aria-labelledby="history-title">
+      <div class="history-head">
+        <h2 id="history-title">История поиска</h2>
+        <button id="clear-history" type="button" class="clear-btn">Очистить</button>
+      </div>
+      <div id="history" class="history"></div>
+    </section>
+
+    <section id="results" class="results" aria-label="Результаты поиска"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
